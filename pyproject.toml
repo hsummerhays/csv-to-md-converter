@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-to-md-converter"
+version = "1.0.0"
+description = "Zero-dependency Python CLI to convert CSV files into clean Markdown tables or sections for NotebookLM."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "Hugh Summerhays" },
+]
+keywords = ["csv", "markdown", "notebooklm", "cli", "filemaker", "mer"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Markup :: Markdown",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/hsummerhays/csv-to-md-converter"
+Repository = "https://github.com/hsummerhays/csv-to-md-converter"
+Changelog = "https://github.com/hsummerhays/csv-to-md-converter/blob/main/CHANGELOG.md"
+
+[project.scripts]
+csv-to-md = "csv_to_md:main"
+
+[tool.setuptools]
+py-modules = ["csv_to_md"]

@@ -1,5 +1,10 @@
 # CSV to Markdown Converter
 
+[![CI](https://github.com/hsummerhays/csv-to-md-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/hsummerhays/csv-to-md-converter/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/hsummerhays/csv-to-md-converter)](https://github.com/hsummerhays/csv-to-md-converter/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+
 Zero-dependency Python CLI for converting `.csv` files into GitHub-Flavored Markdown tables or structured `## Heading` + body sections for long-form text and notes (ideal for AI tools like NotebookLM).
 
 ## Features
@@ -8,6 +13,23 @@ Zero-dependency Python CLI for converting `.csv` files into GitHub-Flavored Mark
   - `sections`: Renders each row as a `## Heading` + body section (with optional `--heading-column` by name or 1-based index), turning in-field line breaks into clean paragraphs without `<br>` tags.
 - **Robust CSV parsing**: Supports UTF-8 BOM (`utf-8-sig`), custom `--encoding` and `--delimiter`, large fields (> 128 KB), and headerless CSVs (`--no-header` / `--columns`).
 - **Single-file or batch mode**: Convert one file, print to `--stdout`, or convert a directory of `.csv` (and `.mer`) files with `--batch`.
+
+## Installation
+
+Run directly with Python 3.10+ (zero external dependencies):
+
+```bash
+git clone https://github.com/hsummerhays/csv-to-md-converter.git
+cd csv-to-md-converter
+python csv_to_md.py --help
+```
+
+Or install as a local CLI command (`csv-to-md`):
+
+```bash
+pip install .
+csv-to-md --help
+```
 
 ## Usage
 
@@ -33,6 +55,10 @@ python csv_to_md.py ./exports --batch -o ./markdown
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
 
 ---
 
